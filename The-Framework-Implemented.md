@@ -1,4 +1,4 @@
-The Framework Implemented is the Reference Implementation of the Universal Smart Energy Framework (USEF). On these pages we provide a short introduction to the Reference Implementation.
+The Framework Implemented is the Reference Implementation of the Universal Smart Energy Framework (USEF). On these pages we provide a short introduction to USEF and the Reference Implementation.
 
 ## About USEF
 USEF was founded in 2014 to accelerate the development of a coherent and commercially viable smart energy system, by designing a scalable solution that recognized the different roles of all stakeholders in an integrated market.
