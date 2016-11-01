@@ -1,3 +1,5 @@
+![USEF Logo](https://usef.energy/Images/Logo.png)
+
 The Framework Implemented is the Reference Implementation of the Universal Smart Energy Framework (USEF). On these pages we provide a short introduction to USEF and the Reference Implementation.
 
 ## An integral market design for the trading of flexible energy use
