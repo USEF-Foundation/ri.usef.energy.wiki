@@ -1,5 +1,3 @@
-# The Framework Implemented#
-
 The Framework Implemented is the Reference Implementation of the Universal Smart Energy Framework (USEF). On these pages we provide a short introduction to the Reference Implementation.
 
 ## About USEF
