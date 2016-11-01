@@ -25,6 +25,6 @@ For more information see https://www.usef.energy.
 * An implementation of the specification tailored to the needs of a specific customer/project.
 
 ## Further reading
-* USEF Role Model
+* [USEF Roles - Overview](https://github.com/USEF-Foundation/ri.usef.energy/wiki/USEF-Roles---Overview)
 
 Feel free to join and add!
